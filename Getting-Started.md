@@ -1,5 +1,7 @@
 # Getting Started
 
+> **Version 1.0 guide.** For the 1.1 test version, see [[Version 1.1]].
+
 ## Your first crop
 
 1. Prepare farmland with a hoe and keep it watered and sufficiently lit.
@@ -8,7 +10,7 @@
 4. Allow the crop to grow. Right-click a mature crop to harvest its produce; the crop stays in its sticks so it can grow again.
 5. Break the planted Crop Sticks to obtain a genetic seed. Analyze it to reveal its values.
 
-A second Crop Stick on an empty plot makes a **crossing plot**. You cannot plant a seed directly on a double plot; see [[Genetics and Breeding]]. Plants may need different light, soil or moisture. Use the [[Soil and Water|Soil Probe]] and the journal to check requirements.
+A second Crop Stick on an empty plot makes a **crossing plot**. You cannot plant a seed directly on a double plot; see [[Genetics and Breeding]]. Plants may need different light, soil or moisture. Use the [[Soil Probe|Soil and Water]] and the journal to check requirements.
 
 ## Useful items
 

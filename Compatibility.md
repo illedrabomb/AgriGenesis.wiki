@@ -1,5 +1,7 @@
 # Compatibility
 
+> **Version 1.0 guide.** For the 1.1 test version, see [[Version 1.1]].
+
 AgriGenesis targets **Minecraft 1.21.1 and NeoForge**. Install matching main mod versions on the client and a dedicated server. Always check the downloaded file's version and dependencies.
 
 ## Pam's HarvestCraft 2

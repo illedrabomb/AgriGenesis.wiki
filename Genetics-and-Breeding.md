@@ -1,5 +1,7 @@
 # Genetics and Breeding
 
+> **Version 1.0 guide.** For the 1.1 test version, see [[Version 1.1]].
+
 ## The three values
 
 Each genetic seed has three values, from 1 to 10:

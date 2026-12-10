@@ -1,5 +1,7 @@
 # Seed Analyzer and Journal
 
+> **Version 1.0 guide.** For the 1.1 test version, see [[Version 1.1]].
+
 ## Seed Analyzer
 
 Place the analyzer and open it with an empty hand. Insert supported seeds in the seed slot to analyze them. A stack of identical seeds can be analyzed together. Analysis reveals existing Growth, Gain and Strength; it does not reroll them. An adjacent Seed Chest provides additional storage.

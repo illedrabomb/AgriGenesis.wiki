@@ -1,5 +1,7 @@
 # Soil and Water
 
+> **Version 1.0 guide.** For the 1.1 test version, see [[Version 1.1]].
+
 Different plants can require specific soil, light and moisture. The **Soil Probe** reads actual soil conditions: right-click soil or Crop Sticks. To compare a seed's needs with the soil, hold the probe in your main hand and the seed in your offhand. The Seed Journal also shows conditions for discovered plants.
 
 ## Water beds
